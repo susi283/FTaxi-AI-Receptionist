@@ -1,0 +1,6 @@
+{
+  "name": "AI Taxi Booking Assistant",
+  "description": "Continuous hands-free voice taxi booking assistant powered by OpenAI Realtime API over WebRTC with Tamil, English, and Tanglish support.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
